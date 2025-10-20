@@ -21,7 +21,7 @@ const HomeLayout = () => {
 
             </header>
 
-            <main className='w-11/12 mx-auto my-3 grid grid-cols-12 mt-15'>
+            <main className='w-11/12 mx-auto my-3 grid grid-cols-12 mt-15 gap-15'>
                 <aside className='col-span-3'>
                     <LeftAside></LeftAside>
                 </aside>

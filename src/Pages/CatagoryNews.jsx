@@ -1,6 +1,6 @@
-import { set } from 'date-fns';
 import React, { useEffect, useState } from 'react';
 import { useLoaderData, useParams } from 'react-router';
+import NewsCard from '../Components/NewsCard';
 
 const CatagoryNews = () => {
     const { id } = useParams();
@@ -29,8 +29,12 @@ const CatagoryNews = () => {
 
     return (
         <div>
-            <h2>Dragon News Home</h2>
-            <p><small>Total News: {catagoryNews.length}</small></p>
+            <h2 className='text-xl text-[#403F3F] font-semibold mb-5'>Dragon News Home</h2>
+            <div className='grid grid-cols-1 gap-5'>
+                {
+                    catagoryNews.map(news => <NewsCard key={news.id} news={news}></NewsCard>)
+                }
+            </div>
         </div>
     );
 };
